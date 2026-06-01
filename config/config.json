@@ -1,0 +1,14 @@
+{
+  "port": "8080",
+  "database": {
+    "host": "localhost",
+    "port": "5433",
+    "username": "postgres",
+    "password": "postgres",
+    "name": "sveta_todo"
+  },
+  "auth": {
+    "secret": "change-me-super-secret-key",
+    "token_ttl_hours": 24
+  }
+}
